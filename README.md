@@ -2,12 +2,6 @@
 
 An interactive Power BI dashboard for exploring COVID-19 cases, deaths, recoveries, testing, and mortality across countries and continents.
 
-## Project contents
-
-- [`MicroProject DV.pbix`](MicroProject%20DV.pbix) — Power BI report and data model.
-- [`worldometer_data.csv`](worldometer_data.csv) — country-level dataset used by the report.
-- [`dashboard-screenshot.jpeg`](dashboard-screenshot.jpeg) — preview of the dashboard layout.
-
 ## Dashboard
 
 The report includes:
