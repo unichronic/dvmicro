@@ -1,4 +1,4 @@
-# COVID-19 Deaths Dashboard
+# COVID-19 Analysis Dashboard
 
 An interactive Power BI dashboard for exploring COVID-19 cases, deaths, recoveries, testing, and mortality across countries and continents.
 
